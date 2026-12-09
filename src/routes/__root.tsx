@@ -14,11 +14,6 @@ import appCss from "../styles.css?url";
 import serif300 from "@fontsource/cormorant-garamond/files/cormorant-garamond-latin-300-normal.woff2?url";
 import sans300 from "@fontsource/montserrat/files/montserrat-latin-300-normal.woff2?url";
 
-// Start downloading the 3D scene chunk as soon as the client entry runs, before hydration.
-// Same dynamic import as ClientCanvas, so the browser fetches it once; mounting is unchanged.
-if (typeof window !== "undefined" && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  void import("../components/three/StageCanvas").catch(() => undefined);
-}
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
