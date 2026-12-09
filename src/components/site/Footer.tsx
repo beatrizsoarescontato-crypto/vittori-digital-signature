@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { EMAIL, INSTAGRAM, INSTAGRAM_URL, VITTORI_WHATS_LABEL, whatsappLink } from "@/lib/contato";
+import { EmailIcon, InstagramIcon, WhatsAppIcon } from "./ContactIcons";
 
 export function Footer() {
   return (
@@ -15,35 +16,29 @@ export function Footer() {
           </p>
         </div>
 
-        <div className="space-y-1.5 text-sm text-marfim/70 md:col-span-6">
+        <div className="space-y-1.5 text-sm font-normal text-marfim/70 md:col-span-6">
           <p className="label-mono mb-2 text-dourado">Contato</p>
           <p>Brasília, DF. Atendemos todo o Brasil e o exterior.</p>
-          <p>
-            <strong className="font-semibold text-marfim">Telefone</strong>: {" "}
-            <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="text-marfim hover:text-dourado">
-              {VITTORI_WHATS_LABEL}
-            </a>
-          </p>
+          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-marfim/70 hover:text-dourado">
+            <WhatsAppIcon aria-hidden="true" className="size-[15px] shrink-0" />
+            <span>{VITTORI_WHATS_LABEL}</span>
+          </a>
           {EMAIL && (
-            <p>
-              E-mail:{" "}
-              <a href={`mailto:${EMAIL}`} className="text-marfim hover:text-dourado">
-                {EMAIL}
-              </a>
-            </p>
+            <a href={`mailto:${EMAIL}`} className="flex items-center gap-2 text-marfim/70 hover:text-dourado">
+              <EmailIcon aria-hidden="true" className="size-[15px] shrink-0" />
+              <span>{EMAIL}</span>
+            </a>
           )}
           {INSTAGRAM && (
-            <p>
-              Instagram:{" "}
-              <a
-                href={INSTAGRAM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-marfim hover:text-dourado"
-              >
-                {INSTAGRAM}
-              </a>
-            </p>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 text-marfim/70 hover:text-dourado"
+            >
+              <InstagramIcon aria-hidden="true" className="size-[15px] shrink-0" />
+              <span>{INSTAGRAM}</span>
+            </a>
           )}
         </div>
 

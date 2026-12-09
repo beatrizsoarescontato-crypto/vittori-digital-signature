@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { MessageCircle } from "lucide-react";
 import { whatsappLink } from "@/lib/contato";
+import { WhatsAppIcon } from "./ContactIcons";
 
 export function WhatsAppFab() {
   const [visivel, setVisivel] = useState(false);
@@ -23,7 +23,7 @@ export function WhatsAppFab() {
         visivel ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-6 opacity-0"
       }`}
     >
-      <MessageCircle className="size-5" aria-hidden="true" />
+      <WhatsAppIcon className="size-5" aria-hidden="true" />
     </a>
   );
 }

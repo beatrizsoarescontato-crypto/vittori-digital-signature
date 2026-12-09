@@ -2,6 +2,7 @@ import { Search, ClipboardList, Clapperboard, ChartNoAxesCombined, Check, X } fr
 import { Line } from "@/components/site/Lines";
 import { Btn, Faq } from "@/components/site/ui";
 import { EMAIL, INSTAGRAM, INSTAGRAM_URL, SHOW_BACKSTAGE_VIDEO, whatsappLink } from "@/lib/contato";
+import { EmailIcon, InstagramIcon } from "@/components/site/ContactIcons";
 
 export function Metodo() {
   const etapas = [
@@ -245,17 +246,19 @@ export function ChamadaFinal() {
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
           <a
             href={`mailto:${EMAIL}`}
-            className="text-dourado underline decoration-dourado/35 underline-offset-4 transition-colors hover:text-marfim"
+            className="inline-flex items-center gap-2 text-dourado underline decoration-dourado/35 underline-offset-4 transition-colors hover:text-marfim"
           >
-            {EMAIL}
+            <EmailIcon aria-hidden="true" className="size-[15px] shrink-0" />
+            <span>{EMAIL}</span>
           </a>
           <a
             href={INSTAGRAM_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-dourado underline decoration-dourado/35 underline-offset-4 transition-colors hover:text-marfim"
+            className="inline-flex items-center gap-2 text-dourado underline decoration-dourado/35 underline-offset-4 transition-colors hover:text-marfim"
           >
-            {INSTAGRAM}
+            <InstagramIcon aria-hidden="true" className="size-[15px] shrink-0" />
+            <span>{INSTAGRAM}</span>
           </a>
         </div>
       </div>

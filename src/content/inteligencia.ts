@@ -28,6 +28,13 @@ export const REGRAS_IA = {
 export const RECORRENCIA_IA = "Implementação acompanhada de suporte, manutenção e melhorias previstas no contrato.";
 
 export function demonstracaoLink(slug: ProdutoSlug) {
-  const produto = slug === "atendente" ? "Atendente de IA" : slug === "sistemas" ? "Sistemas e Painéis" : "Estúdio de Posts Modelados";
-  return henriqueLink(CONTRATACAO_IA[slug].produto, `Olá, Henrique! Vim pelo site da Vittori e gostaria de agendar uma demonstração do produto ${produto}.`);
+  const assunto = slug === "atendente"
+    ? "a Atendente de IA no WhatsApp"
+    : slug === "sistemas"
+      ? "os Sistemas e Painéis de gestão"
+      : "o Estúdio de Posts Modelados";
+  return henriqueLink(
+    CONTRATACAO_IA[slug].produto,
+    `Oi, Henrique! Tudo bem? Vim pelo site da Vittori Creative House e gostaria de falar sobre ${assunto} e agendar uma demonstração.`,
+  );
 }

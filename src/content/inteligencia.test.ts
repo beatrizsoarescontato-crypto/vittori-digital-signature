@@ -7,11 +7,12 @@ describe("regras comerciais da Inteligência de 01/11", () => {
       expect(MODALIDADES_IA).toEqual(["implantacao", "implantacao-recorrencia"]);
       expect(CONTRATACAO_IA[slug]).toHaveProperty("implantacao");
     });
-    it(`${slug}: demonstração vai ao WhatsApp de Henrique`, () => {
+    it(`${slug}: demonstração vai ao WhatsApp de Henrique com a mensagem aprovada`, () => {
       const link = new URL(demonstracaoLink(slug));
+      const assunto = slug === "atendente" ? "a Atendente de IA no WhatsApp" : slug === "sistemas" ? "os Sistemas e Painéis de gestão" : "o Estúdio de Posts Modelados";
       expect(link.hostname).toBe("wa.me");
       expect(link.pathname).toBe("/5517997220909");
-      expect(link.searchParams.get("text")).toContain(slug === "atendente" ? "Atendente de IA" : slug === "sistemas" ? "Sistemas e Painéis" : "Estúdio de Posts Modelados");
+      expect(link.searchParams.get("text")).toBe(`Oi, Henrique! Tudo bem? Vim pelo site da Vittori Creative House e gostaria de falar sobre ${assunto} e agendar uma demonstração.`);
     });
   }
   it("Estúdio é contratado como sistema, não por peça", () => expect(REGRAS_IA.postsCobranca).toBe("sistema"));

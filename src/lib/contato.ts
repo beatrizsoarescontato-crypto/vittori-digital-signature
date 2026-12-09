@@ -24,7 +24,7 @@ export const henriqueLink = (produto?: ProdutoIA, texto?: string) =>
     texto ??
       (produto
         ? `Olá, Henrique! Vim pelo site da Vittori e quero entender a ${produto}.`
-        : "Olá, Henrique! Vim pelo site da Vittori e quero entender a Vittori Inteligência."),
+        : "Oi, Henrique! Tudo bem? Vim pelo site da Vittori Creative House e gostaria de conhecer as soluções da Vittori Inteligência."),
   );
 
 /** Flags de prova: só ligar quando houver material real. */
