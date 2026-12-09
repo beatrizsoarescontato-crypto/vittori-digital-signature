@@ -7,11 +7,11 @@ import {
   ChamadaFinal,
   Metodo,
 } from "@/components/home/Blocos";
-import { VITTORI_WHATS } from "@/lib/contato";
+import { EMAIL, INSTAGRAM_URL, VITTORI_WHATS } from "@/lib/contato";
 
-const TITULO = "Vittori Creative House · Agência criativa em Brasília";
+const TITULO = "Vittori Creative House · Criamos presença";
 const DESC =
-  "Social media, tráfego pago, audiovisual, sites e inteligência artificial para negócios que querem ser escolhidos pela qualidade. Brasília e todo o Brasil.";
+  "Social media, tráfego pago, audiovisual, sites e inteligência artificial para negócios que querem ser escolhidos pela qualidade. Atendemos todo o Brasil e o exterior.";
 
 const JSON_LD = {
   "@context": "https://schema.org",
@@ -23,6 +23,8 @@ const JSON_LD = {
   slogan: "Criamos presença.",
   url: "https://vittoricreativehouse.com.br",
   telephone: `+${VITTORI_WHATS}`,
+  email: EMAIL,
+  sameAs: [INSTAGRAM_URL],
   address: { "@type": "PostalAddress", addressLocality: "Brasília", addressRegion: "DF", addressCountry: "BR" },
   areaServed: ["BR", "Worldwide"],
 };

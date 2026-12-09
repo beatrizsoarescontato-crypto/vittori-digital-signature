@@ -4,9 +4,10 @@ export const VITTORI_WHATS_LABEL = "(61) 9 8137-1674";
 export const HENRIQUE_WHATS = "5517997220909";
 export const HENRIQUE_WHATS_LABEL = "(17) 99722-0909";
 
-/** Preencher quando existirem. Enquanto vazios, não aparecem no site. */
-export const EMAIL: string = "";
-export const INSTAGRAM: string = "";
+/** Canais oficiais exibidos no rodapé e na chamada final. */
+export const EMAIL = "contato@vittoricreativehouse.com.br";
+export const INSTAGRAM = "@vittoricreativehouse";
+export const INSTAGRAM_URL = "https://www.instagram.com/vittoricreativehouse/";
 
 export const MSG_VITTORI = "Olá! Vim pelo site da Vittori e quero conversar sobre a minha marca.";
 

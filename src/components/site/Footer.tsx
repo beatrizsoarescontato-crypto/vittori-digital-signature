@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { EMAIL, INSTAGRAM, VITTORI_WHATS_LABEL, whatsappLink } from "@/lib/contato";
+import { EMAIL, INSTAGRAM, INSTAGRAM_URL, VITTORI_WHATS_LABEL, whatsappLink } from "@/lib/contato";
 
 export function Footer() {
   return (
@@ -36,7 +36,7 @@ export function Footer() {
             <p>
               Instagram:{" "}
               <a
-                href={`https://instagram.com/${INSTAGRAM.replace("@", "")}`}
+                href={INSTAGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-marfim hover:text-dourado"

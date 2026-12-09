@@ -1,7 +1,7 @@
 import { Search, ClipboardList, Clapperboard, ChartNoAxesCombined, Check, X } from "lucide-react";
 import { Line } from "@/components/site/Lines";
 import { Btn, Faq } from "@/components/site/ui";
-import { SHOW_BACKSTAGE_VIDEO, whatsappLink } from "@/lib/contato";
+import { EMAIL, INSTAGRAM, INSTAGRAM_URL, SHOW_BACKSTAGE_VIDEO, whatsappLink } from "@/lib/contato";
 
 export function Metodo() {
   const etapas = [
@@ -241,6 +241,22 @@ export function ChamadaFinal() {
         </p>
         <div className="mt-12 flex flex-col gap-4 sm:flex-row">
           <Btn href={whatsappLink()}>Conversar com a Vittori</Btn>
+        </div>
+        <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+          <a
+            href={`mailto:${EMAIL}`}
+            className="text-dourado underline decoration-dourado/35 underline-offset-4 transition-colors hover:text-marfim"
+          >
+            {EMAIL}
+          </a>
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-dourado underline decoration-dourado/35 underline-offset-4 transition-colors hover:text-marfim"
+          >
+            {INSTAGRAM}
+          </a>
         </div>
       </div>
     </section>

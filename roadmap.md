@@ -1,3 +1,10 @@
+# Contatos, SEO, favicon e sitemap (09/12)
+- [x] E-mail e Instagram oficiais ativados no rodapé e na chamada final; JSON-LD atualizado com `email` e `sameAs`.
+- [x] Título e descrição da home atualizados nos metadados padrão, Open Graph e Twitter.
+- [x] Favicon genérico substituído pela estrela dourada Vittori em SVG e ícone Apple de 180 px.
+- [x] Sitemap com 13 URLs no domínio oficial, sem `/portfolio`; diretiva Sitemap adicionada ao robots.txt.
+- [x] Validação: 73 testes, build OK, links e metadados conferidos na prévia desktop/mobile, sem overflow ou erros JavaScript; cena 3D e animações não alteradas.
+
 # Correções da cena 3D (05/11, rodada V/halo)
 - [x] V não some mais na hero: a proteção de leitura só atua com seção ativa (`side === "none"` retorna inativo antes de qualquer lógica de limites); teste de regressão adicionado.
 - [x] Eclipse separado do V: grupo próprio (`eclGroup`), com escala/posição independentes; o espaço vazio medido dimensiona só o eclipse, nunca o V.
